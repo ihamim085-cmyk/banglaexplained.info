@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BanglaExplained eFootball</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-top: 20px;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin-top: 20px;
+    }
+
+    p {
+      font-size: 16px;
+      margin: 10px 0;
+    }
+
+    button {
+      background-color: #1d4ed8;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 18px;
+      border-radius: 8px;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background-color: #2563eb;
+    }
+
+    .news, .tournament, .contact {
+      background-color: #1e293b;
+      padding: 10px;
+      margin: 15px 0;
+      border-radius: 8px;
+      text-align: left;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    a {
+      color: #60a5fa;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Logo */
+    .logo {
+      width: 150px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- eFootball Logo -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Efootball_Logo.png" alt="eFootball Logo" class="logo">
+
+  <!-- Home Page -->
+  <h1>Welcome to BanglaExplained eFootball</h1>
+  <p>Join me for the latest eFootball news, tournaments, and fun!</p>
+
+  <!-- News Section -->
+  <h2>Latest News</h2>
+
+  <div class="news">
+    <h3>eFootball 2026 Update Released</h3>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Football_Pictogram.svg" alt="Update">
+    <p>Konami released a new update with gameplay improvements for Android players.</p>
+  </div>
+
+  <div class="news">
+    <h3>New Patch: Gameplay Fixes</h3>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Patch_icon.png" alt="Patch">
+    <p>Minor bug fixes and performance improvements added for smoother gaming.</p>
+  </div>
+
+  <div class="news">
+    <h3>Exciting eFootball Match</h3>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/14/Fifa_football_2018.jpg" alt="eFootball Match">
+    <p>Players from Bangladesh and India competed in an online PvP tournament.</p>
+  </div>
+
+  <div class="news">
+    <h3>Top Players This Month</h3>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Soccer_player.jpg" alt="Top Players">
+    <p>Check out the top performing players in eFootball Android league.</p>
+  </div>
+
+  <!-- Play With Me Button -->
+  <h2>Play With Me / Apply Now</h2>
+  <button onclick="playWithMe()">Click Here to Apply</button>
+
+  <!-- Tournament Section -->
+  <h2>Free Tournament</h2>
+  <div class="tournament">
+    <p>Platform: Android Only</p>
+    <p>Prize: Gold 🏅</p>
+    <p>Join our free tournament and show your skills!</p>
+    <p>Join via Telegram: <a href="https://t.me/banglaexplained1" target="_blank">Click Here</a></p>
+    <button onclick="playWithMe()">Apply for Tournament</button>
+  </div>
+
+  <!-- Contact Section -->
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>YouTube: <a href="https://youtube.com/@banglaexplained1?si=cLyPbHAIdtNqQRFq" target="_blank">BanglaExplained1</a></p>
+    <p>Email: <a href="mailto:ihamim085@gmail.com">ihamim085@gmail.com</a></p>
+    <p>WhatsApp: <a href="https://wa.me/01830075002" target="_blank">01830075002</a></p>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    function playWithMe() {
+      // Google Form link → replace with your real Form link
+      window.open("https://forms.gle/EXAMPLE12345", "_blank");
+    }
+  </script>
+
+</body>
+</html>
